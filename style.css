@@ -279,7 +279,7 @@ header {
 .card:hover {
     transform: translateY(-4px);
     background-color: var(--surface-hover);
-    border-color: rgba(56, 189, 248, 0.55);
+    border-color: rgba(216, 17, 183, 0.55);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
 }
 
@@ -316,6 +316,54 @@ header {
 
 .email-text {
     color: var(--text);
+}
+
+/* =========================================
+   Social Media Links
+   ========================================= */
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 1.05rem;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: transform 0.2s ease, border-color 0.2s ease,
+        color 0.2s ease, background-color 0.2s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-2px);
+}
+
+.social-link.facebook:hover {
+    border-color: #1877f2;
+    color: #60a5fa;
+    background-color: rgba(24, 119, 242, 0.12);
+}
+
+.social-link.instagram:hover {
+    border-color: #e1306c;
+    color: #f472b6;
+    background-color: rgba(225, 48, 108, 0.12);
+}
+
+.social-link.youtube:hover {
+    border-color: #ff0000;
+    color: #f87171;
+    background-color: rgba(255, 0, 0, 0.12);
 }
 
 .btn {
