@@ -1,33 +1,36 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <meta charset= "UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <title>About Me | Student Developer</title>
+<html lang="en">
 
-        <link rel="stylesheet" href="style.css" />
-        </head>
-        <body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | Student Developer</title>
 
-        <header>
-            <nav class="navbar container">
-            <a href="#hero" class="logo">Chico</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-        </ul>
-        </nav>
-        </header>
+  <link rel="stylesheet" href="style.css" />
+</head>
 
-        <main>
+<body>
+
+  <header>
+    <nav class="navbar container">
+      <a href="#hero" class="logo">Chico</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
     <!-- Hero Section -->
     <section id="hero" class="hero container">
       <p class="eyebrow">Hi, I'm</p>
       <h1>Chico</h1>
       <p class="tagline">
-        A 23-year-old student developer at the University of San Carlos, born and raised in the islands of the Philippines.
+        A 23-year-old student developer at the University of San Carlos, born and raised in the islands of the
+        Philippines.
       </p>
       <div class="hero-buttons">
         <a href="#projects" class="btn btn-primary">See My Work</a>
@@ -39,10 +42,9 @@
     <section id="about" class="section container">
       <h2>About Me</h2>
       <p>
-        I just passed Programming 1 after spending the semester writing C programs
-        with functions, arrays, and pointers. Before building bigger systems and
-        apps in Programming 2, I wanted to learn how websites are put together from
-        scratch using HTML and CSS.
+        Developer by passion, curious by nature. Interested in web design, data analytics, and technology,
+        with a love for world history, genealogy, and cooking. I enjoy exploring ideas, uncovering stories, and learning
+        something new every day.
       </p>
       <p>
         Outside of coding, I enjoy exploring networking labs and making short-form
@@ -102,21 +104,38 @@
     <section id="contact" class="section container">
       <h2>Contact</h2>
       <p>
-        Want to keep in touch? Give me a follow on any of my social medias.
+        Want to keep in touch? Give me a follow on my socials, or email me at
+        <strong class="email-text">rubioalchare@gmail.com</strong>.
       </p>
       <div class="hero-buttons">
         <a href="mailto:rubioalchare@gmail.com" class="btn btn-primary">Email Me</a>
-        <a href="https://github.com/knownaschicoo" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+        <a href="https://github.com/knownaschicoo" target="_blank" rel="noopener noreferrer"
+          class="btn btn-outline">GitHub</a>
       </div>
     </section>
   </main>
 
-  
+
   <footer class="container">
     <p>&copy; 2026 Chico. Built with HTML &amp; CSS.</p>
   </footer>
 
-    </body>
-    </html>
+  <script>
+    const copyBtn = document.getElementById("copy-email");
 
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("rubioalchare@gmail.com");
+        copyBtn.textContent = "Copied!";
+      } catch {
+        copyBtn.textContent = "Copy failed — select above";
+      }
+      setTimeout(() => {
+        copyBtn.textContent = "Copy Email";
+      }, 2000);
+    });
+  </script>
 
+</body>
+
+</html>
